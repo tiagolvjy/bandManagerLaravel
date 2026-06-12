@@ -1,0 +1,398 @@
+/* ===== Corpo da página ===== */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #202020; 
+    color: #f0f0f0; 
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+/* ===== Cabeçalhos ===== */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff;
+}
+
+/* ===== Textos menores ===== */
+small, .text-muted {
+    color: #b0b0b0;
+
+}
+
+/* ===== Links ===== */
+a {
+    color: #ea1e63;
+    text-decoration: none;
+}
+a:hover {
+    color: #ff5c8a;
+}
+
+/* ===== Botões ===== */
+.btn {
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* primário: rosa */
+.btn-primary {
+    background-color: #ea1e63;
+    color: #fff;
+}
+.btn-primary:hover {
+    background-color: #ff407f;
+}
+
+/* secundário: rosa */
+.btn-secondary {
+    background-color: #ea1e63;
+    color: #fff;
+}
+.btn-secondary:hover {
+    background-color: #ff407f;
+}
+
+/* secundário: cinza */
+.btn-secondary-me-2 {
+    background-color: #c2c2c2;
+    color: #000;
+}
+.btn-secondary-me-2:hover {
+    background-color: #e0e0e0bd;
+    color: #000;
+}
+
+/* sucesso */
+.btn-success {
+    background-color: #28a745;
+    color: #fff;
+}
+.btn-success:hover {
+    background-color: #3ac25c;
+}
+
+/* info */
+.btn-info {
+    background-color: #28a745;
+    color: #fff;
+}
+.btn-info:hover {
+    background-color: #3ac25c;
+    color: #fff;
+}
+
+/* aviso */
+.btn-warning {
+    background-color: #ff7f07;
+    color: #fff;
+}
+.btn-warning:hover {
+    background-color: #ffb039;
+    color: #fff;
+}
+
+/* perigo */
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+.btn-danger:hover {
+    background-color: #e66773;
+}
+
+/* ===== Formulários ===== */
+input, textarea, select {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid #555;
+    padding: 8px 10px;
+    border-radius: 4px; 
+}
+input:focus, textarea:focus, select:focus {
+    border-color: #ea1e63;
+    outline: none;
+}
+
+/* ===== Tabelas ===== */
+.table {
+    background-color: #2a2a2a;
+    color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.table th {
+    background-color: #333;
+    color: #ff80a1;
+    border: none;
+}
+.table td {
+    background-color: #2a2a2a;
+    border-top: 1px solid #444;
+    word-break: break-word;
+    white-space: normal;
+}
+.table tr:hover td {
+    background-color: #383838;
+    color: #fff;
+}
+
+/* ===== Listas ===== */
+.list-group-item {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid #333;
+}
+.list-group-item strong {
+    color: #fff;
+}
+
+/* ===== Alertas ===== */
+/* Alerta de sucesso */
+.alert-success {
+    margin: 15px auto;
+    padding: 14px 20px;
+    max-width: 600px;
+    border-radius: 8px;
+    background-color: #28a745;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(40, 167, 69, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: fadeInDown 0.5s ease;
+    position: relative;
+    transition: opacity 0.5s ease;
+}
+
+/* Alerta de erro */
+.alert-danger {
+    margin: 15px auto;
+    padding: 14px 20px;
+    max-width: 600px;
+    border-radius: 8px;
+    background-color: #dc3545;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(220, 53, 69, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: fadeInDown 0.5s ease;
+    position: relative;
+    transition: opacity 0.5s ease;
+}
+
+
+/* Alerta de aviso */
+.alert-warning-main {
+    margin: 15px auto;
+    padding: 14px 20px;
+    max-width: 600px;
+    border-radius: 8px;
+    background-color: #c72a25;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: fadeInDown 0.5s ease;
+    position: relative;
+    transition: opacity 0.5s ease;
+}
+
+
+/* Animação padrão */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background-color: #1b1b1b;
+    border: none !important;
+    margin-bottom: 0 !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.navbar a, 
+.navbar-brand, 
+.navbar-nav .nav-link {
+    color: #ea1e63 !important;
+    font-weight: bold;
+}
+.navbar a:hover, 
+.navbar-brand:hover {
+    color: #ff407f !important;
+}
+
+/* ===== Cards e Containers ===== */
+.card, .container, .content {
+    background-color: #303030;
+    color: #f0f0f0;
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* ===== Alinhamento dos cards da Home ===== */
+.row.justify-content-center {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.card {
+    background-color: #303030;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Efeito hover leve nos cards */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+}
+
+/* ===== Espaçamento da página ===== */
+main, .container, .content {
+    margin-top: 20px;
+}
+
+/* ===== Corrige textos longos e quebras de linha ===== */
+.descricao-texto {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-line;
+    max-width: 100%;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+    .row.justify-content-center {
+        flex-direction: column;
+        align-items: center;
+    }
+    .col-md-5 {
+        max-width: 90%;
+    }
+}
+
+/* ===== BOTÕES AGRUPADOS EM CONJUNTO ===== */
+.btn-group-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Ajusta espaçamento geral dos botões */
+.btn-group-flex .btn {
+    margin: 0;
+    min-width: 120px;
+}
+
+/* telas muito pequenas */
+@media (max-width: 576px) {
+    .btn-group-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+    .btn-group-flex .btn {
+        width: 90%;
+    }
+}
+
+/* === Correção de Fontes p Cards Membros === */
+.bg-light {
+    background-color: #f8f9fa !important;
+    color: #222 !important;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 500;
+}
+
+.bg-light h6 {
+    color: #111 !important;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.bg-light small {
+    color: #666 !important;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* ===== Corrigindo alinhamento vertical dos cards na Home p os botões===== */
+.row.justify-content-center {
+    align-items: stretch !important;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ====== CARDS DE MEMBROS + BONITOS ====== */
+.membro-card {
+    background-color: #f8f9fa !important;
+    color: #222 !important;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    cursor: default;
+}
+
+.membro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    background-color: #ffffff !important;
+}
+
+.membro-card img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    margin-bottom: 8px;
+    transition: transform 0.3s ease;
+}
+
+.membro-card:hover img {
+    transform: scale(1.08);
+}
+
+.membro-card h6 {
+    font-weight: 600;
+    color: #111 !important;
+    margin-bottom: 3px;
+}
+
+.membro-card small {
+    color: #000000 !important;
+    font-size: 0.95rem;
+}
+
+    
